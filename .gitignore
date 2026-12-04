@@ -1,4 +1,12 @@
-data/
-.env
+# Caché de las APIs (se regenera al ejecutar el notebook)
+datos/
 .ipynb_checkpoints/
 __pycache__/
+.env
+figures.zip
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+# Configuración local del editor
+CLAUDE.md
